@@ -1119,7 +1119,12 @@ He jumps in the room every day. in the room作地点状语  整个句子:主语 
 > 3. **冠词**：a, an, the
 > 4. **感叹词**：oh, wow, hi
 
-冠词的作用: 作为前置定语中的**限定词**, 来修饰名词, 修饰包括 **普通名词**(**可数名词单数**,**可数名词复数**,**不可数名词** )和**专有名词**.
+冠词的作用: 
+
+- 最常见的情况:作为前置定语中的**限定词**, 来限定名词, 限定包括 **普通名词**(**可数名词单数**,**可数名词复数**,**不可数名词** )和**专有名词**.
+
+- 少数情况1: 作为限定词来限定序数词(first第一, second第二, third, forth, fifth...), 即the first, the second,使the first, the second整体名词化, 可以作主语, 表语, 宾语
+- 少数情况2: 作为限定词限定部分形容词, 如the poor, the rich, the old, 同样使其名词化,可以作主语, 表语, 宾语
 
 注意:能作限定词的词类有很多, 可以是**冠词**, 数词, 物主代词, 指示代词, 不定代词等, 我们先来学习冠词作为限定词的情况
 
@@ -1593,7 +1598,7 @@ You can eat the meat.
 
 
 
-#### 3.2.2.4 表方位的名词
+#### 3.2.2.4 限定表方位的名词
 
 - **east** /iːst/ 东
 - **west** /west/ 西
@@ -1626,7 +1631,9 @@ The shop in the east is popular.东边的这家店很受欢迎。  popular /ˈp�
 
 
 
-#### 3.2.2.5 修饰序数词
+#### 3.2.2.5 限定序数词
+
+the也可以修饰序数词(first, second, third, forth, fifth...)
 
 - 序数词作主语/宾语/表语
 
@@ -1636,7 +1643,13 @@ I like **the second**.（宾语）
 
 He is **the third**.（表语）
 
-- 序数词作定语中的限定词修饰名词
+I am the first to reach the finish line.(表语) 我是第一个到达终点线的人
+
+![image-20261212071809670](assets/image-20261212071809670.png)
+
+![image-20261211110936977](assets/image-20261211110936977.png)
+
+特别注意:
 
 **the first** student
 
@@ -1646,7 +1659,9 @@ I am the first student to reach the finish line.
 
 ![image-20261211110936977](assets/image-20261211110936977.png)
 
-the first year
+**the first** year
+
+I got the first in the first year.	我在第一年得到了第一名.
 
 #### 3.2.2.6  天体+世界+天空
 
