@@ -1337,7 +1337,7 @@ He is a doctor.
 
 ## 3.2 定冠词
 
-**the 可以搭配可数名词单数、可数名词复数、不可数名词**
+**the 可以修饰可数名词单数、可数名词复数、不可数名词**
 
 ### 3.2.1 the的发音
 
@@ -1357,7 +1357,7 @@ the school	the schools
 
 the water
 
-the oil
+
 
 - 当the后面限定的单词音标的开头音素为元音， the的音标为/ðɪ/
 
@@ -1374,6 +1374,8 @@ the animal [ˈænɪml]	the animals [ˈænɪmlz]
 the umbrella /ʌmˈbrelə/ 	the umbrellas /ʌmˈbreləz/ 	
 
 the air / eə(r) /	
+
+the oil /ɔɪl/
 
 - 特别注意
 
@@ -1576,6 +1578,141 @@ I need the books.
 爸爸, 我想喝这个牛奶
 
 Father, I want to drink the milk. 
+
+
+
+给我水.
+
+Give me the water.
+
+
+
+你可以吃这块肉.
+
+You can eat the meat.
+
+
+
+#### 3.2.2.4 表方位的名词
+
+- **east** /iːst/ 东
+- **west** /west/ 西
+- **south** /saʊθ/ 南
+- **north** /nɔːθ/ 北
+
+以上四个词都是不可数名词
+
+主要用于in(介词) + 介词宾语( the east/west/south/north)
+
+in the east
+
+in the west
+
+in the south
+
+in the north
+
+- 介词短语作地点状语
+
+The sun rises in the east. 太阳从东方升起。
+
+- 介词短语作表语
+
+The school is in the east.这所学校在东边。
+
+- 介词短语作后置定语
+
+The shop in the east is popular.东边的这家店很受欢迎。  popular /ˈpɒpjələ(r)/ adj 受欢迎的
+
+
+
+#### 3.2.2.5 修饰序数词
+
+- 序数词作主语/宾语/表语
+
+**The first** is my sister.（主语）
+
+I like **the second**.（宾语）
+
+He is **the third**.（表语）
+
+- 序数词作定语中的限定词修饰名词
+
+**the first** student
+
+I am the first student to reach the finish line.
+
+![image-20261211110319204](assets/image-20261211110319204.png)
+
+![image-20261211110936977](assets/image-20261211110936977.png)
+
+the first year
+
+#### 3.2.2.6  天体+世界+天空
+
+ **the sun 太阳**
+
+The sun gives us light.   这里light不可数.	太阳给我们光.
+
+The sun rises in the east. 太阳从东方升起。	
+
+注意:sun是可数名词, 复数 **suns**，指其他恒星
+
+
+
+**the moon 月亮**
+
+I like the moon. 我喜欢月亮.
+
+注意: moon是可数名词, 复数 **moons**：指别的行星的卫星（天文用法）
+
+
+
+**the earth 地球**
+
+The earth is our home. 地球是我们的家园.
+
+注意:earth也是可数名词, 复数 earths 极少用，指别的类地行星，中小学不考
+
+
+
+**the world 世界**
+
+The world is colorful. 世界是五彩缤纷的。
+
+注意:world也是可数名词,复数 `worlds`：多个不同的世界、天地、领域
+
+many different worlds 许多不同的世界
+
+many(不定代词做限定词)  
+
+different(形容词作修饰语)
+
+
+
+**the sky 天空**
+
+The sky is blue.天空是蓝色的。
+
+The plane is flying in the sky. 飞机正在天空中飞翔。
+
+注意:sky是可数名词, 复数skies,比较少用
+
+
+
+以上词语都是可数名词，都有对应的可数名词复数格式，但是单数形式最常用。
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
