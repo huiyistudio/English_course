@@ -1633,7 +1633,7 @@ The shop in the east is popular.东边的这家店很受欢迎。  popular /ˈp�
 
 #### 3.2.2.5 限定序数词
 
-the也可以修饰序数词(first, second, third, forth, fifth...)
+the也可以修饰序数词(first, second, third, forth, fifth...)， 使序数词名词化，且是单数概念
 
 - 序数词作主语/宾语/表语
 
@@ -1643,27 +1643,58 @@ I like **the second**.（宾语）
 
 He is **the third**.（表语）
 
-I am the first to reach the finish line.(表语) 我是第一个到达终点线的人
+I am **the first to reach the finish line**.(表语) 我是第一个到达终点线的人
+
+因为只有**名词**和**很少的代词**可以带后置定语， 所以the first名词化后，可以带后置定语
 
 ![image-20261212071809670](assets/image-20261212071809670.png)
 
 ![image-20261211110936977](assets/image-20261211110936977.png)
 
+
+
 特别注意:
 
-**the first** student
+**the first** student 	这里the first都作为限定词，一起限定中心名词student
 
-I am the first student to reach the finish line.
+![image-20261212085025602](assets/image-20261212085025602.png)
 
-![image-20261211110319204](assets/image-20261211110319204.png)
+#### 3.2.2.6 限定部分形容词
 
-![image-20261211110936977](assets/image-20261211110936977.png)
+the也可以修饰序数词(first, second, third, forth, fifth...)， 使序数词名词化, 且是复数概念, 表示一类人
 
-**the first** year
+- the poor 穷人
+- the rich 富人
+- the old 老年人
+- the young 年轻人
 
-I got the first in the first year.	我在第一年得到了第一名.
+The young **are** full of energy. 年轻人充满活力。
 
-#### 3.2.2.6  天体+世界+天空
+![image-20261212092020414](assets/image-20261212092020414.png)
+
+![image-20261212094734894](assets/image-20261212094734894.png)
+
+
+
+插入知识:
+
+什么是形容词补足语？
+
+某些形容词**语义上不完整**，必须搭配一个介词短语（或从句）来"补足"其含义，这个搭配成分就是**形容词补足语**。
+
+| **形容词** | **补足语**   | **说明**   |
+| :--------- | :----------- | :--------- |
+| full       | **of** sth   | 充满某物   |
+| aware      | **of** sth   | 意识到某物 |
+| afraid     | **of** sth   | 害怕某物   |
+| proud      | **of** sth   | 为某物骄傲 |
+| fond       | **of** sth   | 喜欢某物   |
+| different  | **from** sth | 与某物不同 |
+| good       | **at** sth   | 擅长某物   |
+
+
+
+#### 3.2.2.7  天体+世界+天空
 
  **the sun 太阳**
 
