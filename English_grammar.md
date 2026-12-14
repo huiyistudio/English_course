@@ -1600,9 +1600,37 @@ You can eat the meat.
 
 
 
-#### 3.2.2.4 特指带有后置定语的名词
+#### 3.2.2.4 特指带有后置定语的名词(可数名词单数/复数, 不可数名词)
+
+>  通过后置定语(可以是**介词短语**, 少数副词, 动词不定式短语, 动名词短语, 过去分词短语)修饰前面的名词后, 这个名词就是特指了, 名词前面要用the特指.
+>
+> 这个名词可以是  可数名词单数   可数名词复数   不可数名词
+
+举例:
+
+![image-20261214083919174](assets/image-20261214083919174.png)
+
+- 带后置定语的 可数名词单数 实例:
+
+在车里的这个女孩 是 房书卉.
+
+The girl <u>in the car</u> is Fang Shuhui.
 
 
+
+- 带后置定语的 可数名复数 实例:
+
+在屋里的这些学生 正在唱歌.
+
+The students <u>in the room</u> are singing.
+
+
+
+- 带后置定语的 不可数名词 实例:
+
+在公园里的人们 正在跳舞.
+
+The people <u>in the park</u> are dancing.
 
 
 
@@ -1674,6 +1702,8 @@ I am **the first to reach the finish line**.(表语) 我是第一个到达终点
 特别注意:
 
 **the first** student 	这里the first都作为限定词，一起限定中心名词student
+
+first已经先定了student是第一, 就是特指了, 前面必须加一个the来锁定这个第一.
 
 ![image-20261212085025602](assets/image-20261212085025602.png)
 
@@ -1768,159 +1798,358 @@ The plane is flying in the sky. 飞机正在天空中飞翔。
 
 #### 3.2.2.9 演奏乐器
 
-![image-20261212230147509](assets/image-20261212230147509.png)
+> 当表达演奏一类乐器时, 乐器前**必须**要加the
 
+electronic/ɪˌlekˈtrɒnɪk/	adj 电子的
 
+organ/ˈɔːɡən/	n 管风琴/器官(可数名词)
 
 
 
+我女儿会弹双排键.
 
+My daughter can play the electronic organ. 	electronic organ：电子管风琴（也就是咱们说的双排键，带多层键盘、脚键盘，音色体系接近管风琴）
 
+![image-20261214092705969](assets/image-20261214092705969.png)
 
+我女儿每天弹双排键.
 
+My daughter plays the electronic organ every day.
 
+![image-20261214093126707](assets/image-20261214093126707.png)
 
 
 
+我女儿会弹雅马哈双排键
 
+My daughter can play the Electone.	**Electone**/ɪˈlektəʊn/（雅马哈双排键）
 
 
 
+**keyboard**/ˈkiːbɔːd/（乐器）键盘；（电脑、设备的）键盘
 
+**electronic keyboard** 电子琴
 
+我女儿会弹电子琴
 
+My daughter can play the electronic keyboard. 	electronic keyboard 电子琴（单排便携式）
 
 
 
+> 其它情况, 可以用不定冠词限定乐器
 
+It is an electronic organ. The electronic organ is mine.
 
+an:首次提及
 
+the:回指特指
 
 
 
+#### 3.2.2.10 早/中/晚/过去/未来
 
+- in the morning 在早上
+- in the afternoon 在下午
+- in the evening 在晚上
 
+- in the past 在过去
+- in the future 在将来
 
+I clean my teeth in the morning.
 
 
 
+#### 3.2.2.11 在姓氏复数前
 
+先讲规则：**the + 姓氏复数 = … 一家人 / 夫妇俩**，指这整个家庭，注意是复数概念。 
 
+- **姓氏变复数：**
 
+  s /x/sh /ch 结尾 → + es
 
+​			the Jones**es** 琼斯一家
 
+​			the Fox**es** 福克斯一家
 
+​			the Bush**es** 布什一家
 
+​			the Church**es** 丘奇一家 
 
+​	其余（含各种 y 结尾）→ 直接 + s
 
 
 
+- 如果家庭有孩子, 指一家人
 
+1. the Potter**s** /ˈpɒtəz/波特一家（詹姆、莉莉，哈利的父母）
+   - The Potters lived in Godric’s Hollow. 波特一家住在戈德里克山谷。
+2. the Weasley**s**/ˈwiːzliz/ 卫斯理（韦斯莱）一家
+   - The Weasleys have seven children. 韦斯莱家有七个孩子。
+3. the Malfoy**s** /ˈmælfɔɪz/马尔福一家（卢修斯、纳西莎、德拉科）
+   - The Malfoys support Voldemort/ˈvɒldəmɔːt/. 马尔福一家支持伏地魔。
+4. the Dursleys/ˈdɜːzliz/ 德思礼一家（弗农、佩妮、达力）
+   - The Dursleys hate magic. 德思礼一家讨厌魔法。
 
+- 如果家庭没有孩子, 指夫妇
 
+​	the Lupin**s**/ˈluːpɪnz/ 卢平夫妇（莱姆斯・卢平 + 唐克斯，Lupin 姓氏）
 
+​	The Lupins were very kind. 卢平夫妇十分友善。
 
+备注:
 
+**Godric’s** 是人名 Godric 的所有格：
 
+- **Godric** /ˈɡɒdrɪk/（英） /ˈɡɑːdrɪk/（美）：古英语男子名，戈德里克（哈利波特里的戈德里克・格兰芬多 Godric Gryffindor）
+- **Godric’s** = 戈德里克的
 
+**hollow/ˈhɒləʊ/山谷**
 
+**Godric’s Hollow**：戈德里克山谷，字面含义：**Godric 的山谷**，传说最早由 Godric 建立，因此以此命名。
 
 
 
+#### 3.2.2.12 在部分专有名词前
 
+- 中国节日前
 
+1. **the Spring Festival 春节**
 
+​	**Spring** /sprɪŋ/n. 春天
 
+​	Festival /ˈfestɪvl/n. 节日
 
+2. **the Lantern Festival 元宵节**
 
+​	**Lantern** /ˈlæntən/ n. 灯笼 
 
+3. **the Dragon Boat Festival 端午节**
 
+​	**Dragon** /ˈdræɡən/n. 龙
 
+​	**Boat** /bəʊt/（英） /boʊt/（美） n. 船
 
+​	**Dragon Boat**（名词短语作定语）：龙舟
 
+4. **the Mid‑Autumn Festival 中秋节**
 
+​	**Mid‑Autumn** /ˌmɪd ˈɔːtəm/ adj 秋天中间的
 
+5. **the Double Ninth Festival 重阳节**
 
+​	**Double** /ˈdʌbl/adj. 双重的、两个的
 
+​	**Ninth** /naɪnθ/ 序数词：第九
 
+​	**Double Ninth**：两个九（农历九月初九）
 
+6. **the Qingming Festival 清明节**
 
+​	**Qingming** /ˌtʃɪŋˈmɪŋ/（拼音专有名词作定语）：清明
 
 
 
+**备注：以 Day 结尾的节日， 不加 the**
 
+​	National Day 国庆节
 
+​	May Day 劳动节
 
+​	Children’s Day 儿童节
 
 
 
+- 江河、海洋、湖泊、沙漠、海峡、海湾
 
+the Yellow River 黄河
 
+the Yangtze River 长江   Yangtze /'jæŋzɪ/
 
+the South China Sea 南海
 
+the West Lake 西湖
 
+the Sahara Desert 撒哈拉沙漠 /səˈhɑːrə/  /ˈdezət/
 
+the Taiwan Strait 台湾海峡 /streɪt/
 
+the Bohai Bay 渤海湾  bay/beɪ/海湾
 
+- 山脉, 群岛
 
+  - the + 山名 + Mountains` 山脉  带 the
 
-# 定冠词 the 完整总结（逻辑分类，配套你上面 a/an 的体系，方便对照教学）
+    **the Himalayas**       Himalaya/ˌhɪməˈleɪə/	Himalayas/ˌhɪməˈleɪəz/
 
-底层本质：**the 可以搭配单数可数、复数可数、不可数名词；核心含义：双方心中都明确的 “那一个 / 那些”，特指** 前提：名词可以是单可数、复可数、不可数；**前提条件：听话人能知道说话人指的究竟是哪一个 / 哪一些**； 和 a/an 核心分界：a/an 是不特指；the 是特指；零冠词：泛指类别、习惯搭配。
+  - `the + 岛名 + Islands` 群岛  带 the
 
-## ① 回指特指（和 a/an【首次引入】成对配套，考试最高频）
+    **the Xisha Islands 西沙群岛**  island/ˈaɪlənd/	islands/ˈaɪləndz/
 
-✅ 特征：前文已经用 a/an 第一次引出这个事物，后面再次提到同一个对象，用 the 锁定它 ✅ 逻辑：先 a/an 把东西带进对话，后文 the 回头指代同一个 ✅ 例句： I have a pen. **The pen** is blue. There is a dog in the yard. **The dog** is small. ✅ 关键点：一定是同一个东西；不是同类随便一个，是刚才说的那一个
+  - 备注: Mount + 山峰名  单个山峰不加 the
 
-## ② 语境特指（不用提前提，现场环境、双方共识，一眼就知道是谁 / 哪个）
+    Mount Tai 泰山
 
-✅ 特征：没有上文铺垫，但是当下场景里，目标对象是唯一、明确的；说话人和听者都清楚指哪一个 ✅ 例句： Close **the door**.（眼前这扇门，就这一扇） Look at **the blackboard**.（教室里大家面前的黑板） Where is **the high-speed railway station**?（咱们刚才聊的那座高铁站） ✅ 关键点：依靠现场环境、共同背景锁定，不需要上文介绍
+- 由普通名词构成的国名
 
-## ③ 类指（用 the + 单数可数名词，代表一整个类别，讲这类事物共性）
+​	**the United States** 美国
 
-✅ 特征：主语居多，描述一类东西固有的属性； 👉 对比：`A dog likes meat.`（a 类指） / `The dog is a pet animal.`（the 类指） ✅ 同义转换：The dog is a pet. = A dog is a pet. = Dogs are pets. ✅ 例句： **The computer** has changed our life. 计算机改变了我们的生活。 **The tiger** is a dangerous animal. 老虎是危险的动物。 ✅ 关键点：侧重该物种、该类别的整体；注意：**the 类指只用单数可数**，不可数 / 复数表类别不用这个结构
+​		**the**：定冠词
 
-## ④ 独一无二的事物（世上 / 范围内仅此一个，天然自带特指）
+​		**United** /juːˈnaɪtɪd/ 形容词：联合的、统一的
 
-✅ 特征：名词本身就只有这一个，天然确定，直接加 the ✅ 例句： the sun 太阳，the moon 月亮，the earth 地球，the world 世界 ✅ 补充：季节、月份、星期单独用不加 the；但如果后面有定语限定：the winter of 2025 就要 the
+​		**States** /steɪts/ 名词（state 复数）：州 字面：联合起来的各个州 → 美利坚合众国（美国）
 
-## ⑤ 序数词、形容词最高级前面
+​	**the People’s Republic of China** 中华人民共和国
 
-✅ 特征：排序、程度最高，有明确范围限定，属于 “特定的那一个” ✅ 例句： He is **the first** student to arrive. This is **the most important** part of the computer. ✅ 关键点：序数词、最高级常规搭配 the；前面如果有 my/this 等物主限定词，则去掉 the（my first book）
+![image-20261214105220245](assets/image-20261214105220245.png)
 
-## ⑥ 方位、乐器、姓氏复数、江河山脉群岛、专有名词集合（固定习惯类）
+- 部分著名建筑、古迹
 
-✅ 特征：属于固定约定俗成的搭配，不是通用特指逻辑，需要单独记忆
+1. the Great Wall 长城
 
-1. 方位：in **the east** of the city
-2. 西洋乐器（play + the + 乐器）：play **the piano**
-3. the + 姓氏复数：**the Potters** 波特一家
-4. 江河、海洋、山脉、群岛：the Changjiang River, the Himalayas ✅ 例句： **The Weasleys** like magic. We can see **the Pacific Ocean**.
+​	**the**：定冠词（限定词），特指这独一无二的专有事物
 
-## ⑦ 双方都知道的一批事物：the + 复数名词（特指那一群）
+​	**Great** /ɡreɪt/：形容词，伟大的、巨大的 → 前置定语，修饰 Wall
 
-✅ 例句： Please pass me **the books**.（就是咱们桌上那几本书，不是随便的书） ✅ 区分：Books are useful.（零冠词，类指）
+​	**Wall** /wɔːl/（英） /wɔːl/（美）：名词，墙 → **中心名词**
 
-## ⑧ 比较级特殊结构：the + 比较级，the + 比较级（越…… 就越……）
+2. the Summer Palace 颐和园
 
-✅ 例句： **The more** you practise, **the better** you will be.
+​	**the**：定冠词（限定词）
 
-------
+​	**Summer** /ˈsʌmə(r)/（英） /ˈsʌmər/（美）：名词，夏天；此处作定语（名词定语），夏季的
 
-# 配套重要限制 & 易错边界（备课重点）
+​	**Palace** /ˈpæləs/：名词，宫殿 → **中心名词**
 
-1. 有物主代词（my/your/his/her）、指示代词 this/that/these/those，**绝对不能再加 the** ❌ the my pen ✅ my pen
-2. 单独人名、地名（普通城市、学校）不加 the；但由普通名词构成的专有名词常加 the：the First Middle School
-3. 球类、棋牌、民族乐器、三餐、月份星期，习惯**不加 the**
-4. 不可数名词表泛指，不加 the；一旦是特指那一份，才加 the： Water is important.（泛指水） **The water** in the cup is hot.（杯子里这部分水，特指）
 
-# 快速判断流程（做题顺序，和你 a/an 的判断表配套）
 
-拿到带 the 的名词，依次自问： 是不是上文 a/an 提到过，回头指同一个？→ 回指特指 是不是现场环境、共识，双方都知道是哪一个？→ 语境特指 是不是世上独一无二、序数词 / 最高级、固定搭配（乐器 / 姓氏复数 / 江河）？→ 固定搭配类 是不是 the + 单数名词，描述一类事物整体特征？→ the 类指
+- 报纸
 
-# 一句话极简背诵版
+**《人民日报》 the People’s Daily**	daily/ˈdeɪli/ n 日报 	adj 每日的,日常的
 
-the 有五用法：回头指同一个，现场知是谁，单数表一类，世上独一份，固定搭配里； 遇物主限定词要避让；特指是它的灵魂。
+
+
+- 团体机构
+
+**the United Nations** 联合国
+
+​	the：定冠词
+
+​	United：形容词，联合的
+
+​	Nations /ˈneɪʃnz/ ：名词 nation的 复数，国家 
+
+含义：联合起来的各个国家 → 联合国
+
+
+
+#### 3.2.2.13 在形容词和副词的最高级前
+
+讲形容词时在讲此部分内容
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
