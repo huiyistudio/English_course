@@ -2055,21 +2055,85 @@ the Bohai Bay 渤海湾  bay/beɪ/海湾
 
 ## 3.3 零冠词
 
-### 3.3.1可数名词复数类指
+### 3.3.1 零冠词 + 可数名词复数 类指
 
-> 名词用复数，不锁定任何一个个体，直接代表整个类别，描述一类事物共性、常态
+> 零冠词 + 名词用复数，不锁定任何一个个体，直接代表整个类别，描述一类事物共性、常态
 >
 > 用群体本身泛指这一类，是英语里最自然、最常用的类别表达
 
+形式: 零冠词 ＋　可数名词复数
+
+
+
+a / an + 可数名词单数 作类指时, 一般作主语
+
+比如：
+
+A cat likes fish.
+
+A car has four wheels.
+
+
+
+零冠词 + 可数名词复数 作类指时, 比较灵活, 可以作主语,表语,宾语,介词宾语
+
+- **Teachers should care about students.**（主语）	should/ʃʊd/应该(情态动词)
+
+![image-20261220091204216](assets/image-20261220091204216.png)
+
+- **They are teachers.**（表语）
+- **We respect teachers.**（宾语）
+- **We learn from teachers.**（介词宾语）
+
+![image-20261220092008975](assets/image-20261220092008975.png)
+
+
+
+- We should respect teachers. (宾语)		respect /rɪˈspekt/ 尊重 v
+
+- Students should study hard.(主语)	这里的study 不及物
+
+![image-20261220092724551](assets/image-20261220092724551.png)
+
+Schools should have teachers.(主语, 宾语)
+
+Schools should have good teachers.(主语, 宾语)
+
+![image-20261220093026051](assets/image-20261220093026051.png)
+
+
+
+
+
+### 3.3.2 零冠词 + 不可数名词 类指
+
+> 零冠词 + 不可数名词，单纯指这种物质、这个抽象概念本身，不特指 “这一份、这一块” 
+
+
+
 举例:
 
-**Cats** like fish  =  A cat likes fish                      The cat likes fish 有可能让人误以为特指
+水对生命来说是必要的。
+
+ **Water** is necessary for life.
+
+![image-20261220094520718](assets/image-20261220094520718.png)
+
+干净的水对生命来说是必要的。
+
+**Clean  water** is necessary for life.
+
+![image-20261220094651479](assets/image-20261220094651479.png)
 
 
 
+注意辨别:
 
+**The clean water is necessary for your life.**
 
+这份干净的水对你的生活是必要的。  	里面的water及life都是特指
 
+![image-20261220095044388](assets/image-20261220095044388.png)
 
 
 
