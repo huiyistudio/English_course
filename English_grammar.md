@@ -846,9 +846,13 @@ zoo /zuː/  -> zoos /zuːz/
 >
 > 专有名词一般表示独一无二的事物, 第一个字母要大写.
 >
-> 分类:
+> 分类: 
+>
+> ​	零冠词 + 专有名词
+>
+> ​	the  +  专有名词
 
-#### 2.1无定冠词的专有名词
+#### 2.1零冠词 + 专有名词
 
 ##### 2.1.1 人名
 
@@ -862,7 +866,9 @@ zoo /zuː/  -> zoos /zuːz/
 
 注意:如果人名前有尊称或头衔, 包括身份, 地位, 称号等, 这些名词的第一个字母也要大写,例如:
 
-Professor Zhang 张教授
+Professor Zhang 张教授      professor /prəˈfesə(r)/教授
+
+Premier Zhou 周总理  	premier/ˈpremiə/总理
 
 ##### 2.1.2 称呼
 
@@ -917,11 +923,9 @@ Heihe 黑河
 
 I   live  in  Suifenhe.  我住在绥芬河. 结构:主语 + 谓语(不及物动词) +　地点状语
 
-#### 2.2 前面加定冠词the的专有名词(讲到冠词的时候, 再补充这个内容)
+#### 2.2 the+ 专有名词
 
-> pass
-
-
+见第三章the的部分
 
 #### 2.3 专有名词总结
 
@@ -1335,6 +1339,34 @@ It is a dog. It's a dog.
 他是(一名)医生.
 
 He is a doctor.
+
+
+
+#### 3.1.3.5 每一
+
+- a /an  + 表时间的可数名词单数
+
+  - a + day/week/month/year
+
+    - I play football a day.  =  I play football every day.
+
+  - an + hour / ˈaʊə(r) /
+
+    - The high-speed train usually runs at 260 kilometers an hour.
+
+    速度: run + [at + (数值 + a/an + 时间单位)] , 其中[at + (数值 + a/an + 时间单位)]这个介词短语表示: 以每...多少的速度
+
+- a/an + 表度量单位的可数名词单数
+
+  - a /an + kilometer(公里)/mile(英里)/meter(米)/ kilogram(公斤)
+
+    - The apples are 5 yuan a kilogram.
+
+    价格: be/cost  +[价格 + (a + 单位)]
+
+    cost /kɒst/ v 花费
+
+
 
 
 
@@ -1913,7 +1945,7 @@ I clean my teeth in the morning.
 
 
 
-#### 3.2.2.12 在部分专有名词前
+#### 3.2.2.12 the + 部分专有名词
 
 - 中国节日前
 
@@ -2137,74 +2169,337 @@ Schools should have good teachers.(主语, 宾语)
 
 
 
+### 3.3.3 零冠词 + 部分专有名词
+
+##### 3.3.3.1  零冠词 + 人名
+
+李伟 Li Wei
+
+房兴 Fang Xing
+
+房书卉 Fang Shuhui
+
+房书屹 Fang Shuyi
+
+注意:如果人名前有尊称或头衔, 包括身份, 地位, 称号等, 这些名词的第一个字母也要大写,例如:
+
+Professor Zhang 张教授      professor /prəˈfesə(r)/教授
+
+Premier Zhou 周总理  	premier/ˈpremiə/总理
+
+##### 3.3.3.2  零冠词 + 称呼语
+
+当 **直接称呼（呼语）**，或者 **单独用来指代 “我的爸爸 / 妈妈”、相当于人名来用，前面没有 my/your/the** → 首字母大写
+
+- Dad, come here. 爸爸，过来
+- Mum is cooking. 妈妈正在做饭
+- Thank you, Mother. 谢谢你，妈妈
+
+小写场景（前面有 my/your）
+
+My dad likes durian.
+
+##### 3.3.3.3  零冠词 +  星期, 月份
+
+星期一  Monday
+
+三月  March
+
+Monday is fun.
+
+I like March.
+
+##### 3.3.3.4  零冠词 + 以day结尾的节日
+
+一般为结尾为day 的节日
+
+- Children’s Day  儿童节
+- Teachers’ Day  教师节
+- National Day  国庆节
+- New Year’s Day  元旦
+
+We have fun on **Children’s Day**.
+
+##### 3.3.3.5  零冠词 +  地点, 地名
+
+China 中国
+
+Asia 亚洲
+
+Beijing 北京	注意:BeiJing, Bei Jing(X)
+
+Guangzhou
+
+Harbin 哈尔滨	哈尔滨不是直接按 hā-ěr-bīn 拼成 Haerbin，这是特殊地名（源自满语）
+
+Suifenhe 绥芬河
+
+Mudanjiang 牡丹江
+
+Heihe 黑河
+
+I   live  in  Suifenhe.  我住在绥芬河. 结构:主语 + 谓语(不及物动词) +　地点状语
+
+##### 3.3.3.6  零冠词 + 语言
+
+- English（英语）
+- Chinese（汉语）
+- Russian（俄语）
+- Japanese（日语）
+- French（法语）
+
+举例:
+
+I can speak Chinese and English.
 
 
-# 零冠词完整总结（和前面 a/an、the 一套逻辑，配套备课体系）
 
-底层本质：**名词前面不加 a/an、不加 the**； 核心含义：脱离 “锁定某一个 / 某一类特定样本”，侧重**泛指、抽象、习惯称谓**； 适用范围：复数可数名词、不可数名词；单数可数名词**正常情况下不能裸奔**（单数可数名词绝大多数必须带 a/an/the，这是最大红线） 前提：单数可数名词一般不裸用；能裸奔的单数名词大多是固定搭配、专有名词（星期、月份、三餐、球类等）
+### 3.3.4 零冠词 + 抽象名词
 
-## ① 复数可数名词 类指（最高频，和 a 类指、the 类指三足鼎立）
+- 不可数抽象名词
 
-✅ 特征：名词用复数，不锁定任何一个个体，直接代表整个类别，描述一类事物共性、常态；可以和 a + 单数 /the + 单数类指互换 ✅ 逻辑：用群体本身泛指这一类，是英语里最自然、最常用的类别表达 ✅ 例句： **Cats** like fish. = A cat likes fish. = The cat is a pet. **Computers** help us a lot. ✅ 关键点：没有 “某一个” 的视角，直接看整个群体；不是特指眼前这一批 ❌ 区分：The cats are cute.（带 the，特指眼前 / 上文提到的那些猫，不是类指）
+  - **讲概念时 ,  这时 零冠词 + 不可数抽象名词** (这种情况可以归类到3.3.2中)
 
-## ② 不可数名词 泛指（物质名词、抽象名词）
+  health  健康/helθ/	不可数
 
-✅ 特征：不可数名词，单纯指这种物质、这个抽象概念本身，不特指 “这一份、这一块” ✅ 例句： **Water** is necessary for life. **Knowledge** comes from practice. ✅ 关键点：一旦有定语限定、特指某一部分，就要改用 the ✅ 对比：Water is clean.（泛指水） / The water in the cup is hot.（特指杯子里的水）
+  happiness  幸福/ˈhæpinəs/	不可数
 
-## ③ 固定搭配类：单数名词裸奔（约定俗成，单独记忆，考试重点）
+  举例:
 
-✅ 特征：特定名词单独使用，长期形成零冠词习惯，属于语法特例，不适用普通冠词逻辑
+  Health  is  happiness.
 
-1. 球类、棋牌类（play + 项目） play basketball，play chess
-2. 三餐名称（breakfast /lunch/dinner） I have lunch at 12.
+  ![image-20261220145016073](assets/image-20261220145016073-1797834693402-7.png)
 
-> 补充：如果三餐前面有形容词限定（a big lunch），就要加 a
+  - 表特指时, the + 不可数抽象名词
 
-1. 月份、星期、节日（普通节日；含 festival 的节日另看） in June, on Monday
-2. 学科、语言名称 I study physics. He speaks Chinese.
-3. 称呼、头衔（独一无二的身份，直接呼名 / 头衔） Doctor Li, President Xi
+  举例:
 
-> 对比：He is a doctor.（归类用法，要 a）
+  指 “这个孩子的健康” → 可以用 **the**
 
-1. 交通方式 by + 交通工具（固定短语） by bus, by train, by high-speed railway
+  The health of the child is good.
 
-> 对比：take a bus（动词短语，要冠词）
+  指“这个孩子的幸福”→ 可以用 **the**
 
-## ④ 专有名词（人名、单独的城市、街道、公园名称）
+  The happiness of the child is important.
 
-✅ 特征：本身是独立专属名称，名字自带唯一性，不需要冠词限定 ✅ 例句： Harry Potter, Fang Shuhui, Suifenhe ✅ 关键点：普通名词拼成的专有名词要 the（the First Middle School、the Changjiang River），纯地名、人名不加 the
+  
 
-## ⑤ 名词成对、固定短语（固定习语）
+- 可数抽象名词
 
-✅ 特征：很多并列名词、固定介词短语习惯零冠词 day and night, husband and wife, arm in arm, face to face
+  - **讲概念时， 零冠词 + 可数抽象名词**，**此时这个抽象名词相当于不可数名词类指用法**
 
-## ⑥ 职务、身份作补足语（独一无二的岗位）
+  举例:
 
-✅ 特征：放在宾语补足语、主语补足语位置，表示 “当选、担任这个岗位” ✅ 例句： We made him monitor. 我们选他当班长。 ✅ 关键点：只有这个职位同一时间只有一人时，才零冠词；如果是 “一名班长（很多班长）”，要用 a
+  failure  失败/ˈfeɪljə(r)/	可数
 
-------
+  success  成功/səkˈses/	可数
 
-# 配套重要限制 & 易错边界（备课重点）
+  
 
-1. **红线：单独的单数可数名词，绝大多数情况不能零冠词裸奔** ❌ I like computer. ✅ I like a computer /the computer /computers 只有上面③里那一批固定特例（chess、Monday 这类）除外
-2. 三餐、球类前面如果有限定词（my、this），依然不加冠词；如果有形容词描述一顿饭，可以用 a have a good breakfast
-3. by + 交通工具零冠词；on/in + 交通工具必须加冠词 by bike ✔；on a bike ✔
-4. 物质名词、抽象名词一旦特指某一份、某一部分 → 改用 the
-5. 姓氏单数（Mr Fang）零冠词；the + 姓氏复数（the Fangs）表一家人，要 the
+  Failure is the mother of success.
 
-# 快速判断流程（做题顺序，和 a/an、the 配套）
+  ![image-20261220144238803](assets/image-20261220144238803-1797835001567-9.png)
 
-名词是单数可数吗？ → 是：看是不是球类 / 星期 / 月份 / 三餐 /by 交通工具这类固定特例 → 是→零冠词；不是→不能零冠词，考虑 a/an/the → 不是（复数可数 / 不可数）： 是不是特指某一批、某一部分（双方知道是哪些）→ 是→用 the 是不是单纯讲类别、物质本身、抽象概念 → 是→零冠词
+  
 
-# 一句话极简背诵版
+  - 表示 “一件、一种、一次” → **a/an**
 
-零冠词：复数表一类，不可数泛指物； 球类三餐月星期，人名地名 by 交通； 单数可数别裸奔，特例才不用冠词。
+  The plan was a success.
 
-------
+  
 
-### 三大冠词总对照一句话提纲（方便板书）
+  - 明确特指 → **the**
 
-a/an：单数可数，不特指；四种用途：首次引入、任指、类指、归身份 the：可单可复可不可数，核心是特指；回指、语境特指、the 类指、独一事物、最高级序数、固定搭配 零冠词：复数 / 不可数泛指为主；一批固定单数特例；普通单数可数禁止裸奔
+  The failure made me upset.
+
+### 3.3.5 零冠词 + 表物质的名词
+
+> 表示物质材料本身时, 也就是类指, 此时该物质不可数, 所以 零冠词 + 表示物质的名词(与3.3.2同理)
+
+举例:
+
+wood /wʊd/ 木材 (不可数)
+
+**Wood is hard.** 木头很硬。
+
+**The wood of this desk is hard.** 这张桌子用的木料很硬。→ the 特指
+
+
+
+注意:
+
+wood 树林 (可数)
+
+We walked in **a wood**. 我们在一片小树林里散步。
+
+We walked in **the wood**. 我们在这片小树林里散步。
+
+There are many woods around the city. 城市周围有许多片树林。
+
+
+
+### 3.3.6 零冠词 + 学科
+
+> **学科名称在表示 “这门学科本身”、作类指时，按不可数名词处理，通常零冠词，谓语用单数。**(和3.3.2同理)
+
+| 零冠词 + 学科           | 音标（英 / 美）                            | 中文意思     | 例句                    |
+| :---------------------- | :----------------------------------------- | :----------- | :---------------------- |
+| physics                 | /ˈfɪzɪks/                                  | 物理学       | I study physics.        |
+| maths（英）             | /mæθs/                                     | 数学         | Maths is hard.          |
+| math（美）              | /mæθ/                                      | 数学         | Math is hard.           |
+| mathematics             | /ˌmæθəˈmætɪks/                             | 数学（正式） | Mathematics is exact.   |
+| chemistry               | /ˈkemɪstri/                                | 化学         | She likes chemistry.    |
+| biology                 | /baɪˈɒlədʒi/                               | 生物学       | Biology is interesting. |
+| history                 | /ˈhɪstri/                                  | 历史         | We learn history.       |
+| geography               | /dʒiˈɒɡrəfi/                               | 地理         | Geography is fun.       |
+| English                 | /ˈɪŋɡlɪʃ/                                  | 英语；英文   | He teaches English.     |
+| Chinese                 | /ˌtʃaɪˈniːz/                               | 语文；汉语   | I speak Chinese.        |
+| science                 | /ˈsaɪəns/                                  | 科学         | Science is useful.      |
+| politics                | /ˈpɒlətɪks/                                | 政治学       | Politics is a subject.  |
+| music                   | /ˈmjuːzɪk/                                 | 音乐         | I love music.           |
+| art                     | /ɑːt/                                      | 美术；艺术   | She draws in art.       |
+| PE (physical education) | /ˌpiː ˈiː/（全称 /fɪzɪkl/  /ˌedʒuˈkeɪʃn/） | 体育（课）   | We have PE today.       |
+| IT                      | /ˌaɪ ˈtiː/  information technology         | 信息技术     | IT is popular.          |
+| literature              | /ˈlɪtrətʃə/                                | 文学         | I enjoy literature.     |
+
+
+
+### 3.3.7 零冠词 + 球类/棋牌类
+
+> 前提: play + 球类/棋牌类,  球类也好,棋牌也好都代表这项运动(不可数),  此时零冠词 + 球类/棋牌类(与3.3.2同理)
+
+举例:
+
+- 篮球 
+
+I play basketball every day.	**不可数**
+
+I am playing basketball in PE now.
+
+**I have a basketball.  此时可数, 需要加冠词**
+
+
+
+- 足球
+
+I play football every day.	**不可数**
+
+I am playing football in PE now.
+
+**I have a basketball.  此时<u>可数</u>, 需要加冠词**
+
+
+
+- 羽毛球
+
+**badminton** /ˈbædmɪntən/ 羽毛球这项运动	只有不可数
+
+My daughter plays badminton every Saturday.
+
+![image-20261221061406335](assets/image-20261221061406335.png)
+
+My daughter is playing badminton at Haocheng now.
+
+![image-20261221062550276](assets/image-20261221062550276.png)
+
+- 象棋
+
+  - 国际象棋 chess/tʃes/     **只有不可数**
+
+  I play chess every day.
+
+  - 中国象棋 Chinese chess 	**只有不可数**
+
+  I play Chinese chess every day.
+
+  ![image-20261221063017821](assets/image-20261221063017821.png)
+
+  补充:
+
+  Chinese/ˌtʃaɪˈniːz/
+
+- 名词(n)
+  - 语文(学科), 为普通名词
+    - I like learning Chinese.
+    - I like Chinese.   看语境
+  - 汉语(语言), 为专有名词
+    - I can speak Chinese.
+    - I like Chinese.   看语境
+  - 中国人(可数, 单复数都是Chinese)
+    - I am a Chinese.   可数名词单数
+    - There are two Chinese in the room.   可数名词复数
+- 形容词(adj)
+  - 中国的
+    - Chinese food 中餐
+    - Chinese culture 中国文化
+    - Chinese chess  中国象棋
+    - Chinese class 语文课
+      - There are two Chinese classes today.
+      - 不能说：There are two Chinese today.
+  
+  - 类指中国人
+  
+    - the Chinese 中国人   the + 特定的形容词 -> 名词化
+  
+    这里等同于 the old / the poor/ the reach的用法
+
+### 3.3.8 零冠词 + 三餐
+
+早餐 breakfast /ˈbrekfəst/     早餐，早晨吃
+
+午餐 lunch /lʌntʃ/    午餐，通常中午吃
+
+晚餐 supper /ˈsʌpə(r)/    较简单的晚餐，偏家常、老式用法
+
+正餐 dinner /ˈdɪnə(r)/    一天中较正式、较丰盛的一餐；很多地方指晚餐，也有些地方指中午的正餐
+
+- **类指(泛指)吃饭的活动时(不可数) 零冠词 + 三餐**(与3.3.2同理)
+
+  - have breakfast
+
+  - have lunch
+
+  - have dinner
+
+  - have supper
+
+  I have breakfast at home every morning.
+
+  我每天早上在家吃早饭。
+
+- 其它情况, 三餐可数
+  - the + 三餐可单/可复
+    - The dinner was delicious. 
+    - The breakfasts at the hotel are free.
+  - a/an + 三餐可单
+    - I want a breakfast this morning.
+    - I had an important dinner last night.
+  - 基数词 + 三餐可复
+    - The hotel always provides three big dinners every week.   这家酒店每周总是提供三顿丰盛的正餐。
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
