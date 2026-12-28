@@ -1092,11 +1092,13 @@ He is in the room.   in the room这个介词短语作表语
 
 He jumps in the room every day. in the room作地点状语  整个句子:主语 + 谓语(不及物) + 地点状语 + 时间状语
 
-### 四.名词所有格
+## 四.名词所有格
 
 发音规则：
 
-底层两条分支，**先看【单词是单数还是复数】，再看拼写尾字母** ① **单数名词（可数 / 不可数）** 不管单数末尾字母是不是 s： ✅ 主流标准写法：统一加 ’s（boss’s，Alex’s）； ✅ 少数老式变体：s 结尾单数可以只加撇（boss’，Charles’）； ✅ **发音规则：永远看该单数名词原形最后的音素，单独判定 /ɪz//z//s/**
+底层两条分支，**先看【单词是单数还是复数】，再看拼写尾字母** 
+
+① **单数名词（可数 / 不可数）** 不管单数末尾字母是不是 s： ✅ 主流标准写法：统一加 ’s（boss’s，Alex’s）； ✅ 少数老式变体：s 结尾单数可以只加撇（boss’，Charles’）； ✅ **发音规则：永远看该单数名词原形最后的音素，单独判定 /ɪz//z//s/**
 
 > boss /bɒs/ 尾音 /s/（咝音）→ boss’s /ˈbɒsɪz/，**多增加一个音节，≠ boss 的读音**
 
@@ -1106,6 +1108,163 @@ He jumps in the room every day. in the room作地点状语  整个句子:主语 
 - 复数拼写末尾字母不是 s（children、men、sheep、feet）：加 ’s，发音看这个复数词尾音素判定
 
 > 重点区分对比： 单数：boss（/bɒs/） → boss’s /ˈbɒsɪz/（发音改变，新增 /ɪz/） 复数：buses（/ˈbʌsɪz/） → buses’ /ˈbʌsɪz/（读音和复数一致，不变）
+
+### 4.1 有生命的名词 + 's
+
+> 这里有生命的名词一般指 人 和 动物.
+>
+> 表示人的名词, 一般是人名(专有名词, 比如 Fang Shuhui)/ 表示身份,职业的名词(比如: girl, boy, father, mother, teacher, student, uncle等等)
+> 这个   's   就是"的"的意思 
+
+#### 4.1.1 可单 +'s
+
+- 如何构成可单 + 's
+
+> the girl ->	the girl's	a girl's
+>
+> the dog  ->	the dog's	my dog's
+>
+> the boss  ->	the boss's	my boss's
+>
+> the father  ->	the father's	a father's
+>
+> Note:
+>
+> ​	由于可单不能"裸奔"(by bike 这种特里除外), 所以 可单's 前一定要有限定词限定这个可单.
+
+- 可单's的结尾发音
+
+>  永远看该可单最后的音素，判定是 /ɪz/ /z/ /s/中的哪一个, 与 可单 变 可复结尾发音判定完全一致.
+>
+>  the boss's       boss/bɒs/ 老板     
+>
+>  the teacher's        teacher /ˈtiːtʃə/ 
+>
+>  the girl's  /ɡɜːl/
+
+
+
+- 可单's的作用
+
+> 就是作名词(可单,可复,不可)前置定语中的限定词
+
+这个女孩的书
+
+the girl's book
+
+![image-20261227160626224](assets/image-20261227160626224.png)
+
+这个女孩的英语书
+
+the girl's English book
+
+![image-20261227160707561](assets/image-20261227160707561.png)
+
+一个女孩的英语书
+
+a girl's English book
+
+![image-20261227163314218](assets/image-20261227163314218.png)
+
+> 造句:
+>
+> **这个女孩 的书**      是	好的。
+>
+> 
+>
+> **这个女孩的英语书**	是	好的.
+>
+>    
+>
+> 我喜欢**这个女孩的书**.	like:及物动词, 喜欢的意思
+>
+>   
+>
+> 我喜欢**这个女孩的英语书**.
+>
+> 
+>
+> 它是**一个女孩的英语书**.     it: 人称代词(指动物/事物)
+>
+>   ​    
+
+
+
+#### 4.1.2 可复 + 's
+
+- 遵循可单->可复规律变化的情况(共5种情况)
+
+  - 类指:  零冠词 + 可复'
+
+    - teachers'
+    - students'
+    - girls'
+    - boys'
+    - dogs'
+
+    举例: 
+
+    教师们的工作是伟大的.
+
+    Teachers' work is great.    work译为工作时，为不可
+
+    
+
+    学生们的学业是重要的.
+
+    Students‘  schoolwork  is important.	schoolwork为不可
+
+  - 特指: 限定词 + 可复'
+
+    - the teachers'
+    - my teachers'
+    - the students'
+    - my students'
+
+    举例:
+
+    The teachers' work very hard.    这里的work是不及物动词
+
+  - 如何发音
+
+    可数名词复数怎么发音，可复‘ 就怎么发音
+
+- 不规则的可单->可复
+
+  男警察单数 policeman/pəˈliːsmən/
+
+  男警察复数 policemen/pəˈliːsmən/
+
+  - 类指
+    - Policemen's work is great.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 # 第三章 冠词(虚词)
 
@@ -1731,7 +1890,7 @@ I am **the first to reach the finish line**.(表语) 我是第一个到达终点
 
 ![image-20261212071809670](assets/image-20261212071809670.png)
 
-![image-20261211110936977](assets/image-20261211110936977.png)
+![image-20261224050921528](assets/image-20261224050921528.png)
 
 
 
@@ -2476,6 +2635,26 @@ My daughter is playing badminton at Haocheng now.
     - I had an important dinner last night.
   - 基数词 + 三餐可复
     - The hotel always provides three big dinners every week.   这家酒店每周总是提供三顿丰盛的正餐。
+
+### 3.3.9 零冠词  +  交通工具
+
+> 介词短语 - > 介词by + 零冠词 + 交通工具(可单) -> 这种介词短语表示乘坐某种交通工具, 一般作句子中的状语
+
+举例:
+
+- by bike  骑自行车
+- by bus  坐公交
+- by train  坐火车
+- by plane  坐飞机
+- by ship/boat  坐船
+
+I go home by bike.
+
+![image-20261227081328198](assets/image-20261227081328198.png)
+
+
+
+
 
 
 
