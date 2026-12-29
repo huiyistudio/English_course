@@ -454,7 +454,7 @@
 >
 > He runs quickly.
 
-## 七.定语
+## 七.定语（修订）
 
 ### 1.定义
 
@@ -464,7 +464,7 @@
 
 不管在什么语言里, 名词都是需要定语的, 否则名词的范围就太宽泛了.
 
- 注意:只有普通名词才可以带定语, 专有名词(如人名, 地名, 国家名)不带定语.
+ 注意:主要是普通名词才可以带定语, **专有名词通常不加冠词/限定词来特指，但可以带形容词、后置定语等修饰。**
 
 举例:
 
@@ -490,7 +490,7 @@
     - 数词 three third      three books      The Third Primary School 
     - 指示代词 this that these those      this book   that girl
     - 冠词 a/an/the    a book/an apple/the book
-    - <u>量词 two bottle of     two bottle of water</u>(之后再讲)
+    - <u>量词 two bottles of     two bottles of water</u>(之后再讲)
   - 修饰语
     - 名词 English     English book
     - 形容词  big, small, happy    happy girl
@@ -516,6 +516,13 @@
   Three children in the park are very happy.   
 
   The girl with a book is my daughter.
+
+### 3.定语 + 专有名词
+
+限定词/零冠词 + 修饰语/形容词 + 专有名词
+
+- **young Tom** 年轻的汤姆	
+- **modern China** 现代中国
 
 ## 八.同位语
 
@@ -1094,21 +1101,6 @@ He jumps in the room every day. in the room作地点状语  整个句子:主语 
 
 ## 四.名词所有格
 
-发音规则：
-
-底层两条分支，**先看【单词是单数还是复数】，再看拼写尾字母** 
-
-① **单数名词（可数 / 不可数）** 不管单数末尾字母是不是 s： ✅ 主流标准写法：统一加 ’s（boss’s，Alex’s）； ✅ 少数老式变体：s 结尾单数可以只加撇（boss’，Charles’）； ✅ **发音规则：永远看该单数名词原形最后的音素，单独判定 /ɪz//z//s/**
-
-> boss /bɒs/ 尾音 /s/（咝音）→ boss’s /ˈbɒsɪz/，**多增加一个音节，≠ boss 的读音**
-
-② **复数名词**
-
-- 复数拼写末尾字母是 s（teachers、watches、countries）：只加 ’，**读音 = 复数本身读音，不新增后缀音**
-- 复数拼写末尾字母不是 s（children、men、sheep、feet）：加 ’s，发音看这个复数词尾音素判定
-
-> 重点区分对比： 单数：boss（/bɒs/） → boss’s /ˈbɒsɪz/（发音改变，新增 /ɪz/） 复数：buses（/ˈbʌsɪz/） → buses’ /ˈbʌsɪz/（读音和复数一致，不变）
-
 ### 4.1 有生命的名词 + 's
 
 > 这里有生命的名词一般指 人 和 动物.
@@ -1192,7 +1184,7 @@ a girl's English book
 
 #### 4.1.2 可复 + 's
 
-- 遵循可单->可复规律变化的情况(共5种情况)
+- 规则的可复(遵循可单->可复变化规律, 共5种情况)
 
   - 类指:  零冠词 + 可复'
 
@@ -1223,48 +1215,76 @@ a girl's English book
 
     举例:
 
-    The teachers' work very hard.    这里的work是不及物动词
+    The teachers' work is hard.    这里的work是不及物动词
 
   - 如何发音
 
-    可数名词复数怎么发音，可复‘ 就怎么发音
+    > 可数名词复数怎么发音，可复‘ 就怎么发音
 
-- 不规则的可单->可复
+- 不规则的可复(不遵循可单->可复的变化规律)
 
   男警察单数 policeman/pəˈliːsmən/
 
   男警察复数 policemen/pəˈliːsmən/
 
-  - 类指
-    - Policemen's work is great.
+  - 类指: 零冠词 + 可复'
+    - Policemen's work is high-risk. **警察的工作是高风险的.**      high-risk /ˌhaɪ ˈrɪsk/ 高风险的
+  
+    ![image-20261229095610883](assets/image-20261229095610883.png)
+  
+    - Children's health is important.**儿童的健康很重要。**
+  
+    ![image-20261229095758899](assets/image-20261229095758899.png)
+  
+  - 特指: 限定词 +可复'
+  
+    - The policemen's car is so cool.
+  
+    ![image-20261229094508384](assets/image-20261229094508384.png)
+  
+    - The policemen's cars are so cool.
+  
+    ![image-20261229095043056](assets/image-20261229095043056.png)
+  
+  - 如何发音
+  
+    > 永远看该可复(由可单不规则变化而来的可复)最后的音素，判定是 /ɪz/ /z/ /s/中的哪一个, 与 可单 变 可复结尾发音判定完全一致.
 
 
 
+### 4.2 无生命的名词所有格
+
+> 我们来看一个例子:  这个城市的中心
+>
+> 如果按照有生命的名词所有格来表达的话:  the city's center  (X)
+>
+> 因为城市是没有生命的, 所以不能用's的方式
+>
+> 应该用:  the center of the city
+
+![image-20261229101138129](assets/image-20261229101138129.png)
+
+所以, 想表达:  A(无生命)的B,就用:
+
+![image-20261229104301951](assets/image-20261229104301951.png)
 
 
 
+举例:
 
+- the door of the house
 
+  The door of the house is open.     open即有动词词性, 打开的意思,及物; 也有形容词的词性, 打开的意思
 
+  I want to repair the door of the house.
 
+  ![image-20261229111202501](assets/image-20261229111202501.png)
 
+- the screen of the telephone
 
+  The screen of the telephone is broken.     broken /ˈbrəʊkən/ 形容词 坏的
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+  
 
 # 第三章 冠词(虚词)
 
@@ -1505,7 +1525,7 @@ He is a doctor.
 
 - a /an  + 表时间的可数名词单数
 
-  - a + day/week/month/year
+  - a + day/week/month/year （有错误， 之后纠正）
 
     - I play football a day.  =  I play football every day.
 
@@ -1819,13 +1839,15 @@ The girl <u>in the car</u> is Fang Shuhui.
 
 The students <u>in the room</u> are singing.
 
+在公园里的人们 正在跳舞.
+
+The people <u>in the park</u> are dancing.
+
 
 
 - 带后置定语的 不可数名词 实例:
 
-在公园里的人们 正在跳舞.
-
-The people <u>in the park</u> are dancing.
+The water in the bottle is clean. 
 
 
 
@@ -1904,7 +1926,7 @@ first已经先定了student是第一, 就是特指了, 前面必须加一个the�
 
 #### 3.2.2.7 限定部分形容词
 
-the也可以修饰序数词(first, second, third, forth, fifth...)， 使序数词名词化, 且是复数概念, 表示一类人
+the也可以修饰形容词， 使形容词名词化, 且是复数概念, 表示一类人
 
 - the poor 穷人
 - the rich 富人
@@ -2545,7 +2567,7 @@ I play football every day.	**不可数**
 
 I am playing football in PE now.
 
-**I have a basketball.  此时<u>可数</u>, 需要加冠词**
+**I have a football.  此时<u>可数</u>, 需要加冠词**
 
 
 
@@ -2654,15 +2676,111 @@ I go home by bike.
 
 
 
+# 第四章 代词
+
+> 代词是为了避免重复而用来代替名词的词语.
+>
+> 代词的分类:
+>
+> ![image-20261229155857209](assets/image-20261229155857209.png)
+
+## 4.1 人称代词
+
+> 代替表示人的名词的词语, 就是汉语中的:
+>
+> 我 / 你 / 他 / 她 / 它 / 我们 / 你们 / 他们 / 她们 / 它们
+
+### 4.1.1 分类
+
+> 人称代词分为: 主格   和   宾格
+
+![image-20261229160811388](assets/image-20261229160811388.png)
+
+### 4.1.2 作用
+
+- 主格作主语
+
+I am happy.
+
+I like apples.
+
+You are a teacher.
+
+You play football every day.
+
+He is tired.
+
+He likes pears.
+
+She is smart.
+
+She plays badminton every weekend.
+
+It is a rabbit.
+
+It runs fast.
+
+We are students.
+
+We learn English every day.
+
+You are very beautiful.
+
+You should study hard.
+
+They are brothers.
+
+They like apples.
+
+- 宾格作宾语
+
+The teacher likes me.
+
+The head teacher believes you.
+
+I hate him.
+
+I love her.
+
+I want it.
+
+Help us.
+
+Thank you.
+
+I should help them.
+
+- 主格/**宾格** 都可以作表语, 以**宾格**为主
+
+It is me/I. 是我
+
+### 4.1.3 多个人称代词同时出现时的顺序
+
+- 同时出现多个单数概念的人称代词
+
+![image-20261229164031199](assets/image-20261229164031199.png)
 
 
 
+举例:
 
+He and I are friends.
 
+You and I play football every day.
 
+You and he play badminton every weekend.
 
+You, he and I are friends. （标准）
 
+You and he and I are friends. 语法可接受，不地道。
 
+- 同时出现多个复数概念的人称代词
+
+![image-20261229164556499](assets/image-20261229164556499.png)
+
+举例:
+
+We and you are friends.
 
 
 
